@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "lvgl_template_v8.3",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/lvgl",
+                "${workspaceFolder}/lvgl/src",
+                "${workspaceFolder}/lvgl/demos",
+                "${workspaceFolder}/lvgl/examples",
+                "${workspaceFolder}/lv_drivers",
+                "${workspaceFolder}/build",
+                "D:/Application/Work/MSYS2/ucrt64/include"   // MSYS2 的 SDL2 头文件路径
+            ],
+            "defines": [
+                "LV_CONF_INCLUDE_SIMPLE",
+                "SDL_MAIN_HANDLED",
+                "_DEFAULT_SOURCE"
+            ],
+            "compilerPath": "D:/Application/Work/MSYS2/ucrt64/bin/gcc.exe",
+            "cStandard": "c11",
+            "cppStandard": "c17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
