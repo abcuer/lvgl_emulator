@@ -1,3 +1,0 @@
-D:\Application\Work\MSYS2\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\main.dir/objects.a
-D:\Application\Work\MSYS2\ucrt64\bin\ar.exe qc CMakeFiles\main.dir/objects.a @CMakeFiles\main.dir\objects1.rsp
-D:\Application\Work\MSYS2\ucrt64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\main.dir/objects.a -Wl,--no-whole-archive -o D:\MCU\4_LVGL\lvgl_template_v8.3\bin\main.exe -Wl,--out-implib,D:\MCU\4_LVGL\lvgl_template_v8.3\bin\libmain.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\main.dir\linkLibs.rsp
