@@ -9,7 +9,7 @@
 - CMake Tools
 ### 1. 安装[MSYS2](https://www.msys2.org)
 ### 2. 添加环境变量
-- 系统变量 / 用户变量
+- 系统变量 / 用户变量 均可
 ![alt text](image.png)
 ### 3. 打开```ucrt64.exe``` 输入命令
 -  ```pacman -Syu```
