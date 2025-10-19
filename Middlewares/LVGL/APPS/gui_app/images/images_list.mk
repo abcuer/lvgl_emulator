@@ -1,0 +1,1 @@
+GEN_CSRCS += _test_alpha_320x240.c
